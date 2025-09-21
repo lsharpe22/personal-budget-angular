@@ -16,6 +16,7 @@ import {
   PieController
 } from 'chart.js';
 import { Article } from '../article/article';
+import { Breadcrumbs } from '../breadcrumbs/breadcrumbs';
 
 Chart.register(PieController, ArcElement, Tooltip, Legend, Title);
 
@@ -24,7 +25,7 @@ Chart.register(PieController, ArcElement, Tooltip, Legend, Title);
   standalone: true,
   templateUrl: './homepage.html',
   styleUrls: ['./homepage.scss'],
-  imports: [Article]
+  imports: [Article, Breadcrumbs]
 })
 export class Homepage implements OnInit, AfterViewInit {
   private platformId = inject(PLATFORM_ID);
